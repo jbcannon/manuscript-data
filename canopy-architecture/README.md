@@ -32,3 +32,4 @@ source("scripts/02_multivariate.R")
 Tables and figures are written to `figures/` (created if missing).
 
 Required packages: `tidyverse`, `vegan`, `emmeans`, `restriktor`, `ggrepel`, `ggtext`, `scales`, `ragg`.
+Archived copy: https://doi.org/10.5281/zenodo.25808494
