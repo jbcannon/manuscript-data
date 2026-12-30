@@ -1,0 +1,21 @@
+﻿variable,Group,Trait,Source,Description,Direction
+height,Tree Structure,Height,Point cloud,Total tree height (m),−
+width,Tree Structure,Crown Width,Point cloud,Mean crown width (m),−
+cbh,Tree Structure,CBH,Point cloud,Lowest height of live crown (m),+
+cr_ratio,Tree Structure,Crown Ratio,Point cloud,Crown height / tree height,−
+slenderness,Tree Structure,Slenderness (H/DBH),Derived,Total tree height / DBH (m / m),−
+buttress_ratio,Tree Structure,Buttress Ratio,Point cloud,"Stem diameter at 0.5 m / diameter at 1.37 m, from point-cloud slices",+
+center_of_mass_rel,Tree Structure,Relative Center of Mass,QSM,Height of trunk center of mass / tree height,−
+area_convex,Crown Architecture,Crown Area (convex),Point cloud,Projected crown area from convex hull (m²),−
+area_voxel,Crown Architecture,Crown Area (voxel),Point cloud,Projected crown area from voxel method (m²),−
+lacunarity,Crown Architecture,Crown Lacunarity,Point cloud,Crown area (voxel) / crown area (convex),+
+crown_area_moment,Crown Architecture,Crown Area Moment,Point cloud,Vertical crown area integrated over height (m³),−
+volume_alpha,Crown Architecture,Crown Volume (alpha),Point cloud,Crown volume from alpha shape (m³),−
+volume_voxel,Crown Architecture,Crown Volume (voxel),Point cloud,Crown volume from voxel method (m³),−
+n_primary_branches,Branch Structure,1° Branch Count,QSM,Number of primary branches,−
+internode_distance_mean,Branch Structure,1° Internode Distance,QSM,Mean spacing between primary branch insertion points (m),+
+median_branch_vol,Branch Structure,Median Branch Volume,QSM,Median branch cylinder volume (m³),−
+prop_lte_2cm,Branch Structure,Prop. Branches ≤2cm,QSM,Proportion of branch volume from branches ≤2 cm diameter,+
+prop_gte_10cm,Branch Structure,Prop. Branches ≥10cm,QSM,Proportion of branch volume from branches ≥10 cm diameter,+
+branch_asymmetry,Branch Structure,Branch Asymmetry,QSM,Spatial asymmetry of primary branch distribution,−
+skewness_branch_diam,Branch Structure,Branch Diam. Skewness,QSM,Skewness of branch diameter distribution,+

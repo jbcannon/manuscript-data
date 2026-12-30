@@ -1,0 +1,21 @@
+Group,Trait,p_species,Expected,Pattern,p_TypeA,Significant
+Tree Structure,Height,0,−,pinech=pinpal > pinden=pincar,0,*
+Tree Structure,Crown Width,0,−,pinech=pinpal > pinden=pincar,0.0716,
+Tree Structure,CBH,4e-4,+,pinech < pinpal < pinden < pincar,1e-4,*
+Tree Structure,Crown Ratio,0,−,pinech > pinpal > pinden > pincar,0,*
+Tree Structure,Slenderness (H/DBH),0,−,pinech=pinpal > pinden=pincar,0,*
+Tree Structure,Buttress Ratio,0,+,pinech=pinpal < pinden=pincar,0.0239,*
+Tree Structure,Relative Center of Mass,0.0358,−,pinech=pinpal > pinden > pincar,0.0128,*
+Crown Architecture,Crown Area (convex),0,−,pinech=pinpal > pinden=pincar,0,*
+Crown Architecture,Crown Area (voxel),0,−,pinech=pinpal > pinden=pincar,0,*
+Crown Architecture,Crown Lacunarity,0,+,pinech < pinpal=pinden=pincar,0.6332,
+Crown Architecture,Crown Area Moment,0,−,pinech=pinpal > pinden=pincar,0,*
+Crown Architecture,Crown Volume (alpha),0,−,pinech=pinpal > pinden=pincar,0,*
+Crown Architecture,Crown Volume (voxel),0,−,pinech=pinpal > pinden=pincar,0,*
+Branch Structure,1° Branch Count,0,−,pinech > pinpal > pinden=pincar,0,*
+Branch Structure,1° Internode Distance,3e-4,+,pinech < pinpal < pinden < pincar,1e-4,*
+Branch Structure,Median Branch Volume,0.0778,−,pinech > pinpal > pinden=pincar,NA,
+Branch Structure,Prop. Branches ≤2cm,0.001,+,pinech=pinpal < pinden < pincar,2e-4,*
+Branch Structure,Prop. Branches ≥10cm,0.0326,+,pinech=pinpal=pinden < pincar,0.0095,*
+Branch Structure,Branch Asymmetry,0.0011,−,pinech > pinpal=pinden=pincar,0.1167,
+Branch Structure,Branch Diam. Skewness,0.2725,+,pinech < pinpal=pinden < pincar,NA,
